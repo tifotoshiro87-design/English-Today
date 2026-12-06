@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06 13:03",
+ "fetched_at": "2026-12-07 02:55",
  "channels": [
   {
    "key": "unleashed",
@@ -27,16 +27,16 @@
    "id": "UC9FhkbJnrqdJNmwWbu5PLnw",
    "items": [
     {
-     "title": "Learn English Fast with a Book | Harry Potter and Chamber of Secrets | Bed Time Listening Practice",
+     "title": "Learn English Fast with a Book | Atomic Habit | English Podcast for Beginners | Deep Study",
+     "url": "https://www.youtube.com/watch?v=xm8_qqPcYC0",
+     "thumb": "https://i.ytimg.com/vi/xm8_qqPcYC0/mqdefault.jpg",
+     "date": "2026-12-06"
+    },
+    {
+     "title": "Learn English Fast with a Book | Harry Potter and Chamber of Secrets | English Podcast for Beginners",
      "url": "https://www.youtube.com/watch?v=53PYbNpjGSo",
      "thumb": "https://i.ytimg.com/vi/53PYbNpjGSo/mqdefault.jpg",
      "date": "2026-12-04"
-    },
-    {
-     "title": "Learn English Fast with a Book | Alice in Wonderland | Easy English Listening Practice for Beginners",
-     "url": "https://www.youtube.com/watch?v=8a8dpf_NF1g",
-     "thumb": "https://i.ytimg.com/vi/8a8dpf_NF1g/mqdefault.jpg",
-     "date": "2026-12-03"
     }
    ],
    "error": null
