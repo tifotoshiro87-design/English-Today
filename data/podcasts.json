@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08 08:23",
+ "fetched_at": "2026-12-09 00:44",
  "channels": [
   {
    "key": "unleashed",
@@ -27,16 +27,16 @@
    "id": "UC9FhkbJnrqdJNmwWbu5PLnw",
    "items": [
     {
+     "title": "Slow English Podcast for A2 Beginners| Learn English with Atomic Habits | Read Along with a Teacher",
+     "url": "https://www.youtube.com/watch?v=x4sv-_p-bn0",
+     "thumb": "https://i.ytimg.com/vi/x4sv-_p-bn0/mqdefault.jpg",
+     "date": "2026-12-08"
+    },
+    {
      "title": "English Podcast for Beginners | Learn English with a Book | Deep Study 7 Habits of Effective People",
      "url": "https://www.youtube.com/watch?v=V9zIaHAyQyA",
      "thumb": "https://i.ytimg.com/vi/V9zIaHAyQyA/mqdefault.jpg",
      "date": "2026-12-07"
-    },
-    {
-     "title": "Learn English Fast with a Book | Atomic Habit | English Podcast for Beginners | Deep Study",
-     "url": "https://www.youtube.com/watch?v=xm8_qqPcYC0",
-     "thumb": "https://i.ytimg.com/vi/xm8_qqPcYC0/mqdefault.jpg",
-     "date": "2026-12-06"
     }
    ],
    "error": null
